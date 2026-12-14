@@ -1,0 +1,265 @@
+{
+  "entities": {
+    "Article": {
+      "title": "Article",
+      "description": "Blog article for either patients (pacientes) or physicians (medicos) authored by the clinic administrator.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Article headline.",
+          "minLength": 4,
+          "maxLength": 220
+        },
+        "audience": {
+          "type": "string",
+          "description": "Target audience for the article.",
+          "enum": ["pacientes", "medicos"]
+        },
+        "topic": {
+          "type": "string",
+          "description": "Topic slug used for category filtering.",
+          "enum": [
+            "prevencion",
+            "cronicas",
+            "alimentacion",
+            "infantil",
+            "descanso",
+            "cardiologia",
+            "geriatria",
+            "infectologia",
+            "metabolismo",
+            "comunicacion"
+          ]
+        },
+        "topicLabel": {
+          "type": "string",
+          "description": "Display label for the topic.",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "tagStyle": {
+          "type": "string",
+          "description": "Visual surface style for the topic badge.",
+          "enum": ["mint", "secondary", "cream", "blush"]
+        },
+        "readTime": {
+          "type": "string",
+          "description": "Estimated reading time label (e.g., 5 min).",
+          "minLength": 2,
+          "maxLength": 24
+        },
+        "summary": {
+          "type": "string",
+          "description": "Short summary shown on article cards.",
+          "minLength": 10,
+          "maxLength": 450
+        },
+        "featuredSummary": {
+          "type": "string",
+          "description": "Optional expanded summary shown when featured.",
+          "minLength": 0,
+          "maxLength": 600
+        },
+        "image": {
+          "type": "string",
+          "description": "Optional HTTPS image URL for the article cover.",
+          "minLength": 0,
+          "maxLength": 2000,
+          "pattern": "^(|https?://.+)$"
+        },
+        "imageAlt": {
+          "type": "string",
+          "description": "Accessible alternative text for the cover image.",
+          "minLength": 0,
+          "maxLength": 240
+        },
+        "keywords": {
+          "type": "string",
+          "description": "Search keywords associated with the article.",
+          "minLength": 0,
+          "maxLength": 400
+        },
+        "bodyText": {
+          "type": "string",
+          "description": "Full structured plain-text article body (blank-line paragraphs, ## headings, - bullets).",
+          "minLength": 20,
+          "maxLength": 25000
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Whether this article is highlighted as the lead feature for its audience."
+        },
+        "status": {
+          "type": "string",
+          "description": "Publication visibility status.",
+          "enum": ["published", "draft"]
+        },
+        "authorUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator who created the article.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "authorName": {
+          "type": "string",
+          "description": "Display name of the article author.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the article was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "title",
+        "audience",
+        "topic",
+        "topicLabel",
+        "tagStyle",
+        "readTime",
+        "summary",
+        "featuredSummary",
+        "image",
+        "imageAlt",
+        "keywords",
+        "bodyText",
+        "featured",
+        "status",
+        "authorUid",
+        "authorName",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "BlogSettings": {
+      "title": "BlogSettings",
+      "description": "Public blog configuration document tracking archived bundled article IDs.",
+      "type": "object",
+      "properties": {
+        "hiddenDefaultIds": {
+          "type": "array",
+          "description": "Bounded list (max 30) of bundled default article IDs hidden by the administrator."
+        },
+        "updatedBy": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator who updated settings.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last settings update."
+        }
+      },
+      "required": ["hiddenDefaultIds", "updatedBy", "updatedAt"]
+    },
+    "AppointmentRequest": {
+      "title": "AppointmentRequest",
+      "description": "Patient appointment request containing PII; strictly readable and manageable only by the clinic administrator.",
+      "type": "object",
+      "properties": {
+        "patientName": {
+          "type": "string",
+          "description": "Full name of the patient.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "patientPhone": {
+          "type": "string",
+          "description": "Phone or WhatsApp contact number.",
+          "minLength": 8,
+          "maxLength": 30
+        },
+        "visitMode": {
+          "type": "string",
+          "description": "Requested consultation modality.",
+          "enum": ["presencial", "linea"]
+        },
+        "visitSlot": {
+          "type": "string",
+          "description": "Preferred time block.",
+          "enum": ["manana", "mediodia"]
+        },
+        "visitReason": {
+          "type": "string",
+          "description": "Optional brief reason for the consultation.",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "status": {
+          "type": "string",
+          "description": "Workflow state of the appointment request.",
+          "enum": ["pending", "confirmed", "completed", "cancelled"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the request was submitted."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last status update."
+        }
+      },
+      "required": [
+        "patientName",
+        "patientPhone",
+        "visitMode",
+        "visitSlot",
+        "visitReason",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Server-managed administrator role record keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "role": {
+          "type": "string",
+          "description": "Administrative role marker.",
+          "enum": ["admin"]
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Administrator email address.",
+          "maxLength": 254
+        }
+      },
+      "required": ["role", "email"]
+    }
+  },
+  "firestore": {
+    "/articles/{articleId}": {
+      "schema": { "$ref": "#/entities/Article" },
+      "description": "Collection of patient and physician blog articles. Published articles are publicly readable; drafts and all writes are restricted to the verified administrator."
+    },
+    "/siteSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/BlogSettings" },
+      "description": "Singleton public blog settings document (/siteSettings/blog) storing hidden bundled article IDs; writable only by the verified administrator."
+    },
+    "/appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/AppointmentRequest" },
+      "description": "Private clinic appointment requests containing patient PII. Strictly readable, listable, updatable, and deletable only by the verified administrator."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Read-only admin membership documents keyed by UID; never client-writable."
+    }
+  }
+}

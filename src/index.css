@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E6BFA7;
+  --color-wash-cream: #FBF7F0;
+  --color-wash-blush: #F7EAE6;
+  --color-wash-mint: #E6F0EE;
+
+  --color-light-primary: #072427;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1F3A3D;
+  --color-light-on-primary-container: #D9F6FA;
+
+  --color-light-secondary: #566061;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DAE5E6;
+  --color-light-on-secondary-container: #131D1E;
+
+  --color-light-tertiary: #5C412F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEDE4;
+  --color-light-on-tertiary-container: #2B1608;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+
+  --color-light-background: #FAF9F9;
+  --color-light-on-background: #1A1C1C;
+  --color-light-surface: #FAF9F9;
+  --color-light-surface-dim: #DADAD9;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F3;
+  --color-light-surface-container: #EFEEED;
+  --color-light-surface-container-high: #E9E8E7;
+  --color-light-surface-container-highest: #E3E2E2;
+  --color-light-on-surface: #1A1C1C;
+  --color-light-surface-variant: #DDE4E4;
+  --color-light-on-surface-variant: #414849;
+  --color-light-outline: #727879;
+  --color-light-outline-variant: #C1C8C8;
+  --color-light-inverse-surface: #2F3131;
+  --color-light-inverse-on-surface: #F1F0F0;
+  --color-light-inverse-primary: #AFCCCF;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  --font-display: "Gilda Display", Georgia, serif;
+  --font-headline: "Gilda Display", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --spacing-page-margin: 24px;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 400;
+
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 400;
+
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 400;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 500;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.4px;
+  --text-label-md--font-weight: 500;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.duration-state-change {
+  transition-duration: 120ms;
+}
+
+.ease-state-change {
+  transition-timing-function: ease-out;
+}

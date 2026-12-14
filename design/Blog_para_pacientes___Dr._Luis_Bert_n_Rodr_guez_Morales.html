@@ -1,0 +1,725 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog para pacientes — Dr. Luis Bertín Rodríguez Morales</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="06b02e271b1bcea5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E6BFA7',
+        'wash-cream': '#FBF7F0',
+        'wash-blush': '#F7EAE6',
+        'wash-mint': '#E6F0EE',
+        'light-primary': '#072427',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F3A3D',
+        'light-on-primary-container': '#D9F6FA',
+        'light-secondary': '#566061',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAE5E6',
+        'light-on-secondary-container': '#131D1E',
+        'light-tertiary': '#5C412F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE4',
+        'light-on-tertiary-container': '#2B1608',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FAF9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#FAF9F9',
+        'light-surface-dim': '#DADAD9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F3',
+        'light-surface-container': '#EFEEED',
+        'light-surface-container-high': '#E9E8E7',
+        'light-surface-container-highest': '#E3E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DDE4E4',
+        'light-on-surface-variant': '#414849',
+        'light-outline': '#727879',
+        'light-outline-variant': '#C1C8C8',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F1F0F0',
+        'light-inverse-primary': '#AFCCCF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#AFCCCF',
+        'dark-on-primary': '#072427',
+        'dark-primary-container': '#1F3A3D',
+        'dark-on-primary-container': '#D9F6FA',
+        'dark-secondary': '#BEC8CA',
+        'dark-on-secondary': '#131D1E',
+        'dark-secondary-container': '#3E494A',
+        'dark-on-secondary-container': '#DAE5E6',
+        'dark-tertiary': '#E6BFA7',
+        'dark-on-tertiary': '#2B1608',
+        'dark-tertiary-container': '#49301F',
+        'dark-on-tertiary-container': '#FFEDE4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E3E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#383939',
+        'dark-surface-container-lowest': '#0D0E0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#292A2A',
+        'dark-surface-container-highest': '#343535',
+        'dark-on-surface': '#E3E2E2',
+        'dark-surface-variant': '#414849',
+        'dark-on-surface-variant': '#C1C8C8',
+        'dark-outline': '#8B9293',
+        'dark-outline-variant': '#414849',
+        'dark-inverse-surface': '#E3E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#486366',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gilda Display"', 'sans-serif'],
+        'headline': ['"Gilda Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Pastel Wash Layer + Navigation + Page Header -->
+    <div class="relative bg-gradient-to-b from-wash-cream via-wash-blush/50 to-light-surface border-b border-light-outline-variant">
+
+      <!-- Top Navigation (Shell Parity) -->
+      <header class="w-full max-w-[1200px] mx-auto px-page-margin py-5 flex flex-wrap items-center justify-between gap-4 border-b border-light-outline-variant">
+        <a href="../inicio-perfil/InicioPerfilProfesional.html#inicio" class="flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Dr. Luis Bertín Rodríguez Morales</span>
+          <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Medicina Familiar · U.N.A.M.</span>
+        </a>
+
+        <nav aria-label="Navegación principal" class="flex flex-wrap items-center gap-6">
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#perfil" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Perfil</a>
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#atencion" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Áreas de atención</a>
+          <a href="#blog-pacientes" aria-current="page" class="font-label text-label-lg text-light-on-surface underline underline-offset-4 transition-colors duration-state-change ease-state-change">Blog médico</a>
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#contacto" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Consultorio</a>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#agendar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Agendar cita</span>
+          </a>
+        </nav>
+      </header>
+
+      <!-- Editorial Blog Header -->
+      <section id="blog-pacientes" class="w-full max-w-[1200px] mx-auto px-page-margin py-12 lg:py-14">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">
+              Divulgación en salud · Para pacientes y familias
+            </span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Guías claras para cuidar tu salud en casa
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Artículos escritos con lenguaje sencillo sobre prevención, control de enfermedades crónicas, alimentación y cuidado familiar, revisados por el Dr. Luis Bertín Rodríguez Morales.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <a href="../inicio-perfil/InicioPerfilProfesional.html#blog" class="inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-5 py-2.5 font-label text-label-md text-light-on-surface hover:bg-wash-mint transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">stethoscope</span>
+              <span data-design-text-token="label-md">¿Eres médico? Ver notas clínicas</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+
+      <!-- Featured Patient Article (1:1 Dual Lead) -->
+      <section aria-label="Artículo destacado para pacientes" class="w-full max-w-[1200px] mx-auto px-page-margin py-12 border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6">
+            <div class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrRviKz3t7nMsA7nOroNxEEpsfH0gVnaQs2WATxUqRI0s7Wa2quGItfs_tmxu5fCSos6Z4bl6aqpS-EMpbL68Hiye59CSEGIdcVg_a7S_LLnNTtvmzwsN0jwwpJbvzYaUFXPcyWK8p0_mTX_rcxFR-H593yMcBuEI4K7-nBgNUwpZSvPqgWcEvF4wl8sl7eRh_M7rEq087jHOBnD6V-7GOEgaH8bElXxF0qeC0zqZF87hkSdyuKHL51IZBUl-zYRg" alt="Ventana abierta con luz de mañana y planta de eucalipto para ventilación saludable" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="6988cd0abfcb9e40===../../images/blog_pacientes_respirar.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col items-start gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="inline-flex items-center rounded-full bg-wash-mint px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Artículo destacado · Prevención</span>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">5 min de lectura</span>
+            </div>
+
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Respirar bien es vivir mejor: ¿Por qué prevenir las enfermedades respiratorias cambia tu vida?
+            </h2>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              La mayoría de los cuadros respiratorios graves pueden evitarse con hábitos cotidianos y decisiones oportunas. Conoce los cinco pilares prácticos para proteger tus pulmones y cuándo acudir a valoración médica.
+            </p>
+
+            <div class="pt-2">
+              <!-- COMPONENT: button-primary -->
+              <button type="button" data-article-id="p0" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="open-article inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Leer artículo completo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Rail & Search -->
+      <section aria-label="Explorar artículos de salud" class="w-full max-w-[1200px] mx-auto px-page-margin py-10">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-8 border-b border-light-outline-variant">
+
+          <!-- Category Filter Chips -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filtrar por tema de salud">
+            <button type="button" data-topic-filter="todos" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="topic-tab inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Todos (7)</span>
+            </button>
+
+            <button type="button" data-topic-filter="prevencion" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="topic-tab inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Prevención</span>
+            </button>
+
+            <button type="button" data-topic-filter="cronicas" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="topic-tab inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Crónicas</span>
+            </button>
+
+            <button type="button" data-topic-filter="alimentacion" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="topic-tab inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Alimentación</span>
+            </button>
+
+            <button type="button" data-topic-filter="infantil" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="topic-tab inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Salud infantil</span>
+            </button>
+
+            <button type="button" data-topic-filter="descanso" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="topic-tab inline-flex items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-md">Descanso</span>
+            </button>
+          </div>
+
+          <!-- Search Input -->
+          <div class="w-full lg:w-72">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="flex flex-col gap-1">
+              <span class="sr-only">Buscar artículos de salud</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-title-lg text-light-on-surface-variant pointer-events-none">search</span>
+                <input id="article-search" type="search" placeholder="Buscar tema o síntoma..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-11 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Articles Grid -->
+        <div id="patient-articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-8 items-stretch">
+
+          <!-- 0 (Artículo del Dr. Luis Bertín) -->
+          <article data-topic="prevencion" data-keywords="respirar enfermedades respiratorias pulmones vacunacion lavado manos ventilacion asma neumonia" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrRviKz3t7nMsA7nOroNxEEpsfH0gVnaQs2WATxUqRI0s7Wa2quGItfs_tmxu5fCSos6Z4bl6aqpS-EMpbL68Hiye59CSEGIdcVg_a7S_LLnNTtvmzwsN0jwwpJbvzYaUFXPcyWK8p0_mTX_rcxFR-H593yMcBuEI4K7-nBgNUwpZSvPqgWcEvF4wl8sl7eRh_M7rEq087jHOBnD6V-7GOEgaH8bElXxF0qeC0zqZF87hkSdyuKHL51IZBUl-zYRg" alt="Ventana abierta con luz de mañana y planta de eucalipto" class="w-full aspect-[4/3] object-cover border-b border-light-outline-variant" data-stitch-original-src="6988cd0abfcb9e40===../../images/blog_pacientes_respirar.jpg">
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center rounded-full bg-wash-mint px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Prevención</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">5 min</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                  Respirar bien es vivir mejor: ¿Por qué prevenir las enfermedades respiratorias cambia tu vida?
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Cinco pilares prácticos para proteger tus pulmones —vacunación, lavado de manos, ventilación, evitar irritantes y descanso— y cuándo acudir a consulta.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-article-id="p0" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 1 -->
+          <article data-topic="prevencion" data-keywords="presion arterial hipertension casa monitor" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCa9QvM0gaW84XxoSVJs-8gmGAOLaRTDngo92yOBAwGHctypzxwtbuQIpnZ7pH1P-yvPOOeF_lJsAtJkSBS6KXVXN0hPJPw8MYahJRZFmcWRFUd_xi9tGIRqIAc56huL9hNRwDBswTg0WR5IOIt8cDtaF9YLzDoo81T2iq_xH0cFbV90dJMTarjZQCWoNmeTgovLt23kAWwItEzLBaa1opXGcbWArOIcC5CXzbmzYz9bO9H4_M6nfi6UynVWROemDo" alt="Monitor de presión arterial y libreta de registro" class="w-full aspect-[4/3] object-cover border-b border-light-outline-variant" data-stitch-original-src="7d835814b087a844===../../images/blog_pacientes_presion.jpg">
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center rounded-full bg-wash-mint px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Prevención</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">4 min</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                  Cómo medir tu presión arterial en casa sin errores
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Cinco pasos sencillos de postura, reposo previo y registro semanal para que tus lecturas sean confiables en consulta.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-article-id="p1" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article data-topic="prevencion" data-keywords="chequeo anual estudios laboratorio edad analisis" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCSBvJsGbbzIxnC8IF-StLogyofPimiXDBNw5_vk5SZD63HC1K6YX6yzXxuxq3Q7gfKi2fFoE6PSyU28ULe06Xixre4YEj78TGtTKj_vnR2AVbgO_ytHxFcq9FQOzuxQ4UuDErsh4qgCgj-bLwcXsz2R8CozC8dSlmmyR44E1awMEPig91ekhI1bpnk_vv1jZxd3h_mccCMrq4xxIQfIzZxksxe3ZJwW2LNrmbh4ABUP15qYFw5JyYFmFGLhqn-Rg" alt="Escritorio de consultorio familiar con estetoscopio" class="w-full aspect-[4/3] object-cover border-b border-light-outline-variant" data-stitch-original-src="fa725a2890b2a5cb===../../images/blog_pacientes_familia.jpg">
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center rounded-full bg-wash-mint px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Prevención</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">5 min</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                  ¿Qué estudios necesitas en tu chequeo anual según tu edad?
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Evita análisis innecesarios: revisa qué pruebas de laboratorio y tamizaje sí aportan valor a los 25, 40 y 60 años.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-article-id="p2" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article data-topic="alimentacion" data-keywords="alimentacion nutricion plato saludable dieta familia" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1ei79awG9rfuHHpoQ7acVPfLTATDKXzl_SfEj2-zWkGZfqajA3VXgT-wseHo9l5Z012jnIaXYcjwXSmqvG2DfnGUl0gg8N2YQ4LVewRKz4A5H4oBRXOmZCp0PRxuAKWULTdCbnW39f1PBPpBSWdexyauB2oY4cEiq4JBFmE0mK01D94gnr4i6Sq7mm26CMSYv3kiT_PfnssAKLffuaMSh12rndj07msGsmO4SHU3AIIvm3jF4FgHlPiv52VndJxLB" alt="Tazón con vegetales frescos, aguacate y aceite de oliva" class="w-full aspect-[4/3] object-cover border-b border-light-outline-variant" data-stitch-original-src="48dbb6576bfe3168===../../images/blog_pacientes_nutricion.jpg">
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center rounded-full bg-wash-cream px-3 py-1 font-label text-label-md text-light-on-surface border border-light-outline-variant" data-design-text-token="label-md">Alimentación</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">5 min</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                  Plato saludable en la mesa familiar sin dietas extremas
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Cómo equilibrar verduras, proteínas y carbohidratos cotidianos para mejorar energía, glucosa y peso sostenible.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-article-id="p4" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article data-topic="descanso" data-keywords="sueno dormir insomnio descanso higiene" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHykArhUJ3WLJAqCXDVxVne6HZpYafb0bxQT8onYVyDs9hoCGgMb-oPqrcp24Wmp9DXy5xo6S00iVCBsCJEa9cRcaKPEeZhAzAzG0ZfxSUwkyKdzhG02vMM1I3aldcL2K_lNcUzuBG-H1LQkJJZd-K-1XbKG7gigtkwv67Jd5Te_uWo3RYrtKxM_BXmY99gPUaGVdbMehlkMx8ip075Px_78E66UpQ1xYjK8ADVfLtxq3zdZglwHR89Xfv1qhD" alt="Habitación tranquila con luz natural y ropa de cama clara" class="w-full aspect-[4/3] object-cover border-b border-light-outline-variant" data-stitch-original-src="2c13e25716d44acc===../../images/blog_pacientes_sueno.jpg">
+              <div class="p-6 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center rounded-full bg-wash-blush px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Descanso</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">4 min</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                  Higiene del sueño: hábitos reales para descansar mejor
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Ajustes de horarios, luz y rutinas nocturnas que ayudan a conciliar el sueño sin depender de medicamentos.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-article-id="p5" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article data-topic="infantil" data-keywords="ninos infantil fiebre tos respiratoria alarma" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4 transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center rounded-full bg-wash-mint px-3 py-1 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Salud infantil</span>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">4 min</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                Señales de alarma en infecciones respiratorias infantiles
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Qué síntomas puedes vigilar en casa con tranquilidad y cuándo acudir de inmediato a valoración médica.
+              </p>
+            </div>
+            <div>
+              <button type="button" data-article-id="p3" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article data-topic="cronicas" data-keywords="diabetes glucosa azucar cronicas metas control" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="patient-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 gap-4 transition-colors duration-state-change ease-state-change hover:bg-wash-cream">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Crónicas</span>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">6 min</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+                Vivir bien con diabetes tipo 2: metas prácticas día a día
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Qué significa la hemoglobina glucosilada, cómo evitar picos de glucosa y qué revisiones anuales protegen tu salud.
+              </p>
+            </div>
+            <div>
+              <button type="button" data-article-id="p6" class="open-article inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+                <span data-design-text-token="label-lg">Leer artículo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-search" hidden class="mt-8 rounded-lg bg-wash-cream border border-light-outline-variant p-10 text-center flex flex-col items-center gap-3">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No encontramos artículos con ese término</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Prueba con otra palabra clave o vuelve a mostrar todos los temas de salud para pacientes.
+          </p>
+          <button id="reset-filters-btn" type="button" class="mt-2 inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Ver todos los artículos</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Consultation Callout Band -->
+      <section aria-label="Agenda de consulta" class="w-full max-w-[1200px] mx-auto px-page-margin py-12">
+        <div class="rounded-lg bg-wash-mint border border-light-outline-variant p-8 lg:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-xl">
+            <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Carlos Salazar No. 135 · Tacámbaro, Michoacán</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              ¿Tienes dudas sobre alguno de estos temas?
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Agenda una consulta de Medicina Familiar de lunes a viernes de 8:00 a 14:00 h (previa cita) o escríbenos por WhatsApp.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="../inicio-perfil/InicioPerfilProfesional.html#agendar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg">Agendar cita en línea</span>
+            </a>
+
+            <a href="https://wa.me/525658144434?text=Hola%20Dr.%20Luis%20Bert%C3%ADn%2C%20le%C3%AD%20un%20art%C3%ADculo%20de%20su%20blog%20y%20quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">WhatsApp: 56 5814 4434</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="w-full max-w-[1200px] mx-auto px-page-margin py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2 flex flex-col gap-2">
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Dr. Luis Bertín Rodríguez Morales</span>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Médico especialista en medicina familiar (U.N.A.M.) con diplomado en atención geriátrica en primer nivel de atención. Carlos Salazar No. 135, Tacámbaro, Michoacán, México.
+          </p>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Céd. Prof. 09276706 · Céd. Esp. 12000709</span>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Secciones</span>
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#perfil" class="font-body text-body-md text-light-on-surface hover:underline">Perfil profesional</a>
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#atencion" class="font-body text-body-md text-light-on-surface hover:underline">Áreas de atención</a>
+          <a href="#blog-pacientes" class="font-body text-body-md text-light-on-surface hover:underline">Blog para pacientes</a>
+          <a href="../inicio-perfil/InicioPerfilProfesional.html#agendar" class="font-body text-body-md text-light-on-surface hover:underline">Agendar cita</a>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Contacto directo</span>
+          <a href="tel:+525658144434" class="font-body text-body-md text-light-on-surface hover:underline tabular-nums">Tel. 56 5814 4434</a>
+          <a href="https://wa.me/525658144434" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-light-on-surface hover:underline">WhatsApp del consultorio</a>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lun–Vie 8:00 a 14:00 h · Previa cita</span>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant">
+        <div class="w-full max-w-[1200px] mx-auto px-page-margin py-4 flex flex-wrap items-center justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Aviso informativo: los artículos del blog no sustituyen una valoración médica presencial.</span>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">© 2026 Dr. Luis Bertín Rodríguez Morales</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Article Reader Modal -->
+  <div id="article-modal" hidden class="fixed inset-0 z-50 bg-light-scrim/50 flex items-center justify-center p-4">
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-article-title" class="w-full max-w-2xl bg-light-surface border border-light-outline-variant rounded-lg p-6 lg:p-8 flex flex-col gap-5 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 border-b border-light-outline-variant pb-4">
+        <div class="flex flex-col gap-1">
+          <span id="modal-article-audience" class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md"></span>
+          <h3 id="modal-article-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md"></h3>
+        </div>
+        <button id="close-article-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Cerrar artículo" class="inline-flex items-center justify-center w-10 h-10 shrink-0 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="modal-article-body" class="flex flex-col gap-4 font-body text-body-lg text-light-on-surface-variant"></div>
+
+      <div class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+        <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Dr. Luis Bertín Rodríguez Morales · Tacámbaro, Mich.</span>
+        <a href="../inicio-perfil/InicioPerfilProfesional.html#agendar" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Agendar consulta sobre este tema</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.topic-tab');
+      const cards = document.querySelectorAll('.patient-card');
+      const searchInput = document.getElementById('article-search');
+      const emptyBox = document.getElementById('empty-search');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      let currentTopic = 'todos';
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const topic = card.getAttribute('data-topic');
+          const keywords = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+          const matchesTopic = currentTopic === 'todos' || topic === currentTopic;
+          const matchesSearch = !query || keywords.includes(query);
+
+          if (matchesTopic && matchesSearch) {
+            card.hidden = false;
+            visibleCount++;
+          } else {
+            card.hidden = true;
+          }
+        });
+
+        emptyBox.hidden = visibleCount > 0;
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          currentTopic = tab.getAttribute('data-topic-filter');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              t.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:bg-light-surface-container-low');
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:bg-light-surface-container-low');
+            }
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+      resetBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        tabs[0].click();
+      });
+
+      const articles = {
+        p0: {
+          audience: 'Para pacientes · Prevención · 5 min',
+          title: 'Respirar bien es vivir mejor: ¿Por qué prevenir las enfermedades respiratorias cambia tu vida?',
+          paragraphs: [
+            'Cada día respiramos alrededor de veinte mil veces sin apenas notarlo. Sin embargo, cuando aparece una infección respiratoria —desde un resfriado común hasta una neumonía o una crisis de asma—, esa acción automática se vuelve difícil y agota el cuerpo. Aunque solemos pensar que estas enfermedades son inevitables durante los cambios de clima o el invierno, la medicina preventiva demuestra lo contrario: la mayoría de los cuadros graves pueden evitarse con hábitos cotidianos y decisiones oportunas.',
+            'Prevenir no significa vivir con miedo, sino darle a nuestros pulmones y vías aéreas las herramientas necesarias para defenderse antes de que un virus, una bacteria o un agente irritante logre enfermarnos.',
+            '¿Por qué es tan importante actuar antes de tener síntomas? Las enfermedades respiratorias tienen un impacto directo en la calidad de vida. Un cuadro mal cuidado puede provocar ausentismo laboral o escolar, complicaciones cardiovasculares y hospitalizaciones, especialmente en niños pequeños, adultos mayores, mujeres embarazadas y personas con enfermedades crónicas como diabetes, hipertensión o enfermedad pulmonar obstructiva crónica. Además, muchas infecciones virales se contagian incluso antes de que aparezcan las primeras molestias. Por eso, la prevención protege tanto tu salud individual como la de tu familia y comunidad.',
+            'Cinco pilares prácticos para proteger tus pulmones:',
+            '1. Mantén tu esquema de vacunación al día: Las vacunas contra la influenza, el neumococo y la COVID-19 no siempre impiden un contagio leve, pero reducen de forma drástica el riesgo de neumonía, hospitalización y complicaciones graves.',
+            '2. Lávate las manos con frecuencia: Nuestras manos tocan superficies contaminadas y luego van hacia la nariz, la boca o los ojos. Lavarlas con agua y jabón durante al menos veinte segundos corta una de las principales vías de transmisión.',
+            '3. Ventila los espacios cerrados: Abrir ventanas diariamente permite renovar el aire y disminuye la concentración de virus, polvo y contaminantes dentro del hogar o la oficina.',
+            '4. Evita el humo y los irritantes: El tabaco, el vapeo, el humo de leña y la exposición prolongada a químicos dañan las defensas naturales de los bronquios y favorecen infecciones recurrentes.',
+            '5. Cuida tu descanso, hidratación y alimentación: Dormir bien, beber suficiente agua y consumir frutas y verduras ricas en antioxidantes mantiene activo el sistema inmunológico.',
+            '¿Cuándo acudir a valoración médica? La automedicación —sobre todo el uso innecesario de antibióticos— no cura los virus y puede generar resistencia bacteriana. Consulta a tu médico de cabecera si presentas fiebre persistente por más de tres días, falta de aire, silbidos en el pecho, dolor torácico o cansancio extremo.',
+            'Incorporar medidas preventivas en tu rutina diaria es una inversión sencilla con beneficios duraderos. Cuidar tu respiración hoy te permite mantener tu energía, proteger a quienes te rodean y disfrutar cada etapa de la vida con bienestar.'
+          ]
+        },
+        p1: {
+          audience: 'Para pacientes · Prevención · 4 min',
+          title: 'Cómo medir tu presión arterial en casa sin errores',
+          paragraphs: [
+            'Tomarte la presión en casa es una de las mejores herramientas para ajustar tu tratamiento con precisión, siempre que se haga en condiciones de reposo.',
+            '1. Descansa sentado al menos 5 minutos con la espalda apoyada y los pies en el suelo sin cruzar las piernas.',
+            '2. Evita café, tabaco o ejercicio en los 30 minutos previos y coloca el brazalete directamente sobre la piel del brazo a la altura del corazón.',
+            '3. Realiza dos tomas separadas por un minuto por la mañana y por la noche durante una semana antes de tu consulta.'
+          ]
+        },
+        p2: {
+          audience: 'Para pacientes · Prevención · 5 min',
+          title: '¿Qué estudios necesitas en tu chequeo anual según tu edad?',
+          paragraphs: [
+            'Hacerse paquetes extensos de laboratorio sin indicación médica suele generar ansiedad por hallazgos sin relevancia clínica. En medicina familiar priorizamos estudios con respaldo científico según tu edad y antecedentes.',
+            'Entre los 20 y 39 años, el enfoque está en presión arterial, glucosa en ayuno, perfil de lípidos si hay factores familiares y tamizaje cervical.',
+            'A partir de los 40 años, evaluamos riesgo cardiovascular global, función renal en personas con hipertensión o diabetes y tamizaje oportuno de cáncer colorrectal y de mama.'
+          ]
+        },
+        p3: {
+          audience: 'Para pacientes · Salud infantil · 4 min',
+          title: 'Señales de alarma en infecciones respiratorias infantiles',
+          paragraphs: [
+            'La mayoría de los cuadros respiratorios en la infancia son virales y mejoran con hidratación, control de la fiebre y vigilancia en casa.',
+            'Acude a valoración inmediata si notas respiración rápida, hundimiento de las costillas al respirar, dificultad para beber líquidos, somnolencia excesiva o fiebre persistente por más de 72 horas.'
+          ]
+        },
+        p4: {
+          audience: 'Para pacientes · Alimentación · 5 min',
+          title: 'Plato saludable en la mesa familiar sin dietas extremas',
+          paragraphs: [
+            'Comer bien no requiere alimentos costosos ni menús separados para cada integrante de la familia. La regla visual más práctica es llenar la mitad del plato con verduras variadas, un cuarto con proteína (frijol, pollo, pescado, huevo o queso fresco) y un cuarto con cereales integrales o tortilla.',
+            'Prioriza agua natural durante las comidas y reserva bebidas azucaradas o ultraprocesados para ocasiones puntuales.'
+          ]
+        },
+        p5: {
+          audience: 'Para pacientes · Descanso · 4 min',
+          title: 'Higiene del sueño: hábitos reales para descansar mejor',
+          paragraphs: [
+            'Dormir menos de 6 horas de forma crónica eleva el estrés metabólico y dificulta el control de la presión arterial y el peso.',
+            'Procura despertar a la misma hora todos los días, evita pantallas brillantes al menos 45 minutos antes de acostarte y mantén tu habitación fresca y oscura.'
+          ]
+        },
+        p6: {
+          audience: 'Para pacientes · Crónicas · 6 min',
+          title: 'Vivir bien con diabetes tipo 2: metas prácticas día a día',
+          paragraphs: [
+            'El control de la diabetes tipo 2 va mucho más allá de una cifra aislada de glucosa en ayuno. En consulta revisamos tu hemoglobina glucosilada (HbA1c) cada 3 a 6 meses, tu presión arterial y tu perfil de lípidos.',
+            'Caminar 20 a 30 minutos después de comer, tomar tu medicación en horario regular y revisar tus pies diariamente son hábitos sencillos que previenen complicaciones a largo plazo.'
+          ]
+        }
+      };
+
+      const modal = document.getElementById('article-modal');
+      const modalAudience = document.getElementById('modal-article-audience');
+      const modalTitle = document.getElementById('modal-article-title');
+      const modalBody = document.getElementById('modal-article-body');
+      const closeBtn = document.getElementById('close-article-modal');
+
+      document.querySelectorAll('.open-article').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = articles[btn.getAttribute('data-article-id')];
+          if (!item) return;
+          modalAudience.textContent = item.audience;
+          modalTitle.textContent = item.title;
+          modalBody.innerHTML = item.paragraphs.map((p) => `<p>${p}</p>`).join('');
+          modal.hidden = false;
+        });
+      });
+
+      closeBtn.addEventListener('click', () => { modal.hidden = true; });
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

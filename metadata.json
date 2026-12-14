@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Luis Bertín Rodríguez Morales — Medicina Familiar",
+  "description": "Sitio profesional de Medicina Familiar en Tacámbaro, Michoacán. Perfil médico, áreas de atención, blog para pacientes, blog clínico para médicos y agenda de citas en línea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
